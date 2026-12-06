@@ -1,0 +1,31 @@
+[2.038s] Invoking command in '/home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/build --no-deps symlink_data
+[2.415s] running develop
+[2.650s] running egg_info
+[2.650s] creating wall_description.egg-info
+[2.680s] writing wall_description.egg-info/PKG-INFO
+[2.681s] writing dependency_links to wall_description.egg-info/dependency_links.txt
+[2.681s] writing requirements to wall_description.egg-info/requires.txt
+[2.681s] writing top-level names to wall_description.egg-info/top_level.txt
+[2.682s] writing manifest file 'wall_description.egg-info/SOURCES.txt'
+[2.736s] reading manifest file 'wall_description.egg-info/SOURCES.txt'
+[2.737s] writing manifest file 'wall_description.egg-info/SOURCES.txt'
+[2.768s] running build_ext
+[2.768s] Creating /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/lib/python3.12/site-packages/wall-description.egg-link (link to .)
+[2.770s] 
+[2.771s] Installed /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description
+[2.771s] running symlink_data
+[2.772s] creating /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/ament_index
+[2.772s] creating /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/ament_index/resource_index
+[2.772s] creating /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/ament_index/resource_index/packages
+[2.773s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/resource/wall_description -> /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/ament_index/resource_index/packages
+[2.773s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/package.xml -> /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description
+[2.773s] creating /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/launch
+[2.773s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/launch/view_wall.launch.py -> /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/launch
+[2.773s] creating /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/rviz
+[2.775s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/rviz/wall.rviz -> /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/rviz
+[2.776s] creating /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/urdf
+[2.776s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/urdf/wall.urdf.xacro -> /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/urdf
+[2.778s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/urdf/materials.xacro -> /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/urdf
+[2.778s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/urdf/wall_macro.xacro -> /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/urdf
+[2.778s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/urdf/inertials.xacro -> /home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/share/wall_description/urdf
+[2.831s] Invoked command in '/home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stefano/ece569-fall2026/Lab4/ws4/src/install/wall_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stefano/ece569-fall2026/Lab4/ws4/src/build/wall_description/build --no-deps symlink_data

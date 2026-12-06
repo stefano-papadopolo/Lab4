@@ -1,0 +1,31 @@
+[1.827s] Invoking command in '/home/stefano/ece569-fall2026/Lab4/ws4/build/table_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data
+[2.151s] running develop
+[2.366s] running egg_info
+[2.366s] creating table_description.egg-info
+[2.387s] writing table_description.egg-info/PKG-INFO
+[2.387s] writing dependency_links to table_description.egg-info/dependency_links.txt
+[2.387s] writing requirements to table_description.egg-info/requires.txt
+[2.388s] writing top-level names to table_description.egg-info/top_level.txt
+[2.388s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[2.430s] reading manifest file 'table_description.egg-info/SOURCES.txt'
+[2.431s] writing manifest file 'table_description.egg-info/SOURCES.txt'
+[2.453s] running build_ext
+[2.453s] Creating /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.12/site-packages/table-description.egg-link (link to .)
+[2.454s] 
+[2.454s] Installed /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description
+[2.454s] running symlink_data
+[2.455s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/ament_index
+[2.455s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/ament_index/resource_index
+[2.455s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/ament_index/resource_index/packages
+[2.455s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/resource/table_description -> /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/ament_index/resource_index/packages
+[2.455s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/package.xml -> /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description
+[2.456s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/launch
+[2.456s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/launch/view_table.launch.py -> /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/launch
+[2.456s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/rviz
+[2.456s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/rviz/table.rviz -> /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/rviz
+[2.456s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.456s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/urdf/materials.xacro -> /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.456s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/urdf/table_macro.xacro -> /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.456s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/urdf/inertials.xacro -> /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.456s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/urdf/table.urdf.xacro -> /home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/share/table_description/urdf
+[2.497s] Invoked command in '/home/stefano/ece569-fall2026/Lab4/ws4/build/table_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stefano/ece569-fall2026/Lab4/ws4/install/table_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stefano/ece569-fall2026/Lab4/ws4/build/table_description/build --no-deps symlink_data

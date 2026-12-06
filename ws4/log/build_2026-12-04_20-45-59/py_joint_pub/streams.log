@@ -1,0 +1,25 @@
+[1.829s] Invoking command in '/home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub/build --no-deps symlink_data
+[2.155s] running develop
+[2.370s] running egg_info
+[2.370s] creating py_joint_pub.egg-info
+[2.392s] writing py_joint_pub.egg-info/PKG-INFO
+[2.392s] writing dependency_links to py_joint_pub.egg-info/dependency_links.txt
+[2.392s] writing entry points to py_joint_pub.egg-info/entry_points.txt
+[2.392s] writing requirements to py_joint_pub.egg-info/requires.txt
+[2.392s] writing top-level names to py_joint_pub.egg-info/top_level.txt
+[2.392s] writing manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+[2.435s] reading manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+[2.435s] writing manifest file 'py_joint_pub.egg-info/SOURCES.txt'
+[2.459s] running build_ext
+[2.459s] Creating /home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.12/site-packages/py-joint-pub.egg-link (link to .)
+[2.459s] Installing csv script to /home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/py_joint_pub
+[2.460s] 
+[2.460s] Installed /home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub
+[2.461s] running symlink_data
+[2.461s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/ament_index
+[2.461s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/ament_index/resource_index
+[2.461s] creating /home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/ament_index/resource_index/packages
+[2.461s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub/resource/py_joint_pub -> /home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/ament_index/resource_index/packages
+[2.461s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub/package.xml -> /home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub
+[2.461s] symbolically linking /home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub/resource/example_lissajous.csv -> /home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/share/py_joint_pub
+[2.508s] Invoked command in '/home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stefano/ece569-fall2026/Lab4/ws4/install/py_joint_pub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stefano/ece569-fall2026/Lab4/ws4/build/py_joint_pub/build --no-deps symlink_data
